@@ -204,7 +204,7 @@ int main() {
 
 Результат запуска:
 
-![Вывод программы](![alt text](task4_output(1).png))
+![Вывод программы](![alt text](4.png))
 
 ```
 g1 0x557cbbd2d160 0x557cbbd2d35c
